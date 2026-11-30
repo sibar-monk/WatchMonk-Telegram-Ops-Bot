@@ -1,0 +1,13 @@
+.env
+.env.*
+!.env.example
+.venv/
+venv/
+project_venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+workspace/
+logs/
+*.log
+.DS_Store
